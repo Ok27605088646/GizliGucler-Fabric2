@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "gizliguclerclient",
+	"version": "${version}",
+	"name": "GizliGucler Client",
+	"description": "Gizli Güçler Paper eklentisi için istemci yardımcısı: Z/X/G yetenek tuşları ve yetenek HUD'u.",
+	"authors": ["GizliGucler"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.gizliguc.client.GizliGuclerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
